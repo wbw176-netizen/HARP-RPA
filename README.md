@@ -165,14 +165,13 @@ PRA310 and PRA201 are used for supervised binding affinity prediction. The targe
 
 Dataset files and structures should be placed under `./datasets` according to the paths in each dataset YAML file.
 
-## Supplementary Reference: AlphaFold 3 Predicted MS2–RNA Structures (Post-Publication)
+## Supplementary Reference: AlphaFold Server Predicted MS2–RNA Structures (Post-Publication)
 
-*Note: The published HARP-RPA study relied exclusively on a shared experimental MS2 structural template and did not use AlphaFold 3 predictions. The structures archived in the Zenodo repository below were generated post-publication solely as an independent exploratory reference set for comparative testing.*
+*Note: The published HARP-RPA study relied exclusively on a shared experimental MS2 structural template and did not use AlphaFold Server or AlphaFold 3 predictions. The structures hosted on Hugging Face below were generated post-publication solely as an independent exploratory reference set for comparative testing.*
 
-- **Archive & Access**: Available on Zenodo at [https://doi.org/10.5281/zenodo.23486566](https://doi.org/10.5281/zenodo.23486566) (DOI: `10.5281/zenodo.23486566`).
-- **Generation & Format**: Predicted using a locally deployed AlphaFold 3 pipeline, retaining the top-ranked model (`ranking_score`) and converted to `.pdb` format. These coordinates are computational predictions rather than experimentally determined structures.
-- **License & Terms of Use**: While the HARP-RPA codebase and original datasets remain under the **MIT License**, these supplementary AlphaFold 3 predicted structures are **excluded from the MIT License** and are provided strictly for **non-commercial research purposes** in accordance with the [AlphaFold 3 Output Terms of Use](https://github.com/google-deepmind/alphafold3/blob/main/OUTPUT_TERMS_OF_USE.md). No AlphaFold 3 model weights are included.
-- **Citation**: If you use these structures in your work, please cite our HARP-RPA study (*Bioinformatics*) along with this Zenodo dataset (DOI: `10.5281/zenodo.23486566`), as well as Abramson et al., *Nature* (2024) for the underlying AlphaFold 3 predictions.
+- **Archive & Access**: Hosted on Hugging Face at [bowen12355/HARP-RPA-datasets (`datasets/`)](https://huggingface.co/datasets/bowen12355/HARP-RPA-datasets/tree/main/datasets) (see the `README.md` and `Legally Binding Terms of Use.txt` inside the archive for full details).
+- **Generation & Format**: Generated via **AlphaFold Server** (retaining the top-ranked model by ranking score and formatted/converted as `.pdb`) together with corresponding split definitions (`splits/`). These are computational predictions rather than experimental structures.
+- **License & Citation**: Excluded from the repository's **MIT License**; provided strictly for **non-commercial research** under the [AlphaFold 3 Output Terms of Use](https://github.com/google-deepmind/alphafold3/blob/main/OUTPUT_TERMS_OF_USE.md) (no model weights included). If used, please cite our HARP-RPA study (*Bioinformatics*) and Abramson et al., *Nature* (2024).
 
 ## Training
 
