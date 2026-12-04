@@ -165,6 +165,15 @@ PRA310 and PRA201 are used for supervised binding affinity prediction. The targe
 
 Dataset files and structures should be placed under `./datasets` according to the paths in each dataset YAML file.
 
+## Supplementary Reference: AlphaFold 3 Predicted MS2–RNA Structures (Post-Publication)
+
+*Note: The published HARP-RPA study relied exclusively on a shared experimental MS2 structural template and did not use AlphaFold 3 predictions. The structures archived in the Zenodo repository below were generated post-publication solely as an independent exploratory reference set for comparative testing.*
+
+- **Archive & Access**: Available on Zenodo at [https://doi.org/10.5281/zenodo.23486566](https://doi.org/10.5281/zenodo.23486566) (DOI: `10.5281/zenodo.23486566`).
+- **Generation & Format**: Predicted using a locally deployed AlphaFold 3 pipeline, retaining the top-ranked model (`ranking_score`) and converted to `.pdb` format. These coordinates are computational predictions rather than experimentally determined structures.
+- **License & Terms of Use**: While the HARP-RPA codebase and original datasets remain under the **MIT License**, these supplementary AlphaFold 3 predicted structures are **excluded from the MIT License** and are provided strictly for **non-commercial research purposes** in accordance with the [AlphaFold 3 Output Terms of Use](https://github.com/google-deepmind/alphafold3/blob/main/OUTPUT_TERMS_OF_USE.md). No AlphaFold 3 model weights are included.
+- **Citation**: If you use these structures in your work, please cite our HARP-RPA study (*Bioinformatics*) along with this Zenodo dataset (DOI: `10.5281/zenodo.23486566`), as well as Abramson et al., *Nature* (2024) for the underlying AlphaFold 3 predictions.
+
 ## Training
 
 Run HARP-RPA on PRA310:
