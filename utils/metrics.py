@@ -166,14 +166,9 @@ def cal_weighted_loss(pred_dict, y, mask, loss_types, loss_weights):
         
 
 def cal_pearson(pred, gt):
-    # print("Pearson Cal:", np.unique(pred.shape), np.unique(gt.shape))
-    if np.isnan(stats.pearsonr(pred, gt).statistic):
-        print("Pearson Cal:", pred, gt)
     return stats.pearsonr(pred, gt).statistic
 
 def cal_spearman(pred, gt):
-    if np.isnan(stats.spearmanr(pred, gt).statistic):
-        print("SPearman Cal:", pred, gt)
     return stats.spearmanr(pred, gt).statistic
 
 def cal_rmse(pred, gt):
