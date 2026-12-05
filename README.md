@@ -276,7 +276,35 @@ python run.py \
   --run_config ./config/runs/finetune_ms2.yml \
   finetune dG
 ```
+### MS2-RNA with predicted structures
 
+This experiment uses a separate predicted structure for each RNA variant and follows the same five-fold split as the shared-template experiment.
+
+Download [MS2-RNA.zip](https://huggingface.co/datasets/bowen12355/HARP-RPA-datasets/resolve/main/datasets/MS2-RNA.zip) and extract it under `datasets/`. The split file should be at `datasets/MS2-RNA/splits/MS2-RNA.csv`, with structures in `datasets/MS2-RNA/PDBs/`.
+
+#### Train
+
+```bash
+python run.py \
+  --model_config ./config/models/harp_rpa_ms2_rna.yml \
+  --data_config ./config/datasets/MS2-RNA.yml \
+  --run_config ./config/runs/finetune_ms2_rna.yml \
+  finetune dG
+```
+
+#### Evaluate the released checkpoints
+
+```bash
+hf download bowen12355/HARP-RPA-V1 \
+  --include 'MS2-RNA-5-FOLD/log_fold_*/checkpoint/*.ckpt' \
+  --local-dir ./weights
+
+python run.py \
+  --model_config ./config/models/harp_rpa_ms2_rna.yml \
+  --data_config ./config/datasets/MS2-RNA.yml \
+  --run_config ./config/runs/test_ms2_rna.yml \
+  test dG
+```
 
 ### PRA310 protein sequence-aware split below 50% identity
 
