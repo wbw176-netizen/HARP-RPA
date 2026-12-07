@@ -256,7 +256,7 @@ python run.py \
 
 ### MS2-RNA affinity prediction
 
-Download the [five MS2-RNA checkpoints](https://huggingface.co/bowen12355/HARP-RPA-V1/tree/main/MS2-RNA-5-FOLD) to `weights/MS2_RNA_5_fold/` and run the test command.
+Download the [five MS2-RNA checkpoints](https://huggingface.co/bowen12355/HARP-RPA-V1/tree/main/MS2-RNA-5-FOLD) to `weights/` and run the test command.
 
 ```bash
 python run.py \
