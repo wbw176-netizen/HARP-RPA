@@ -6,8 +6,8 @@ wandb: false
 restore_labels_fp32: true
 
 ckpts:
-  - './weights/MS2-RNA-5-FOLD/log_fold_0/checkpoint/39-0.5342.ckpt'
-  - './weights/MS2-RNA-5-FOLD/log_fold_1/checkpoint/33-0.5690.ckpt'
-  - './weights/MS2-RNA-5-FOLD/log_fold_2/checkpoint/34-0.5731.ckpt'
-  - './weights/MS2-RNA-5-FOLD/log_fold_3/checkpoint/16-0.4513.ckpt'
-  - './weights/MS2-RNA-5-FOLD/log_fold_4/checkpoint/55-0.5957.ckpt'
+  - './weights/MS2-RNA-5-FOLD/log_fold_0/checkpoint/fold0.ckpt'
+  - './weights/MS2-RNA-5-FOLD/log_fold_1/checkpoint/fold1.ckpt'
+  - './weights/MS2-RNA-5-FOLD/log_fold_2/checkpoint/fold2.ckpt'
+  - './weights/MS2-RNA-5-FOLD/log_fold_3/checkpoint/fold3.ckpt'
+  - './weights/MS2-RNA-5-FOLD/log_fold_4/checkpoint/fold4.ckpt'
